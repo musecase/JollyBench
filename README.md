@@ -8,6 +8,7 @@ Each reveal includes the model's original submission, the physical result, and a
 
 ## Follow the calendar
 
+- [Official leaderboard](https://musecase.github.io/JollyBench/)
 - [All revealed entries](entries/)
 - [Scoring rubric](SCORING.md)
 - [Challenge and methodology](RULES.md)
