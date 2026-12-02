@@ -1,0 +1,8 @@
+# Convenience only; do not rely on ignore rules to protect private files.
+.DS_Store
+Thumbs.db
+.env
+.env.*
+private/
+unreleased/
+working/
