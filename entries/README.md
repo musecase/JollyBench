@@ -1,11 +1,7 @@
 # Revealed entries
 
-Only published entries belong here.
+The folders listed above are the chronological reveal archive. Each folder is named for its reveal date and model; only published entries belong here. No separate index needs updating.
 
-| Reveal | Model | Entry |
-|---|---|---|
-| December 1 | Haiku 5.5 | [JollyBell](01-haiku-5.5/) |
+Each folder may contain the unmodified submission, host notes, images, recordings and observation notes. Scores are kept in the official leaderboard.
 
-Each folder may contain the unmodified submission, host notes, images, recordings, and observation notes. The official leaderboard holds scores.
-
-For new entries, copy [the entry template](../templates/ENTRY.md) into a new folder and rename it README.md. See [publishing instructions](../PUBLISHING.md).
+For new entries, copy [the entry template](../templates/ENTRY.md) into a new folder and rename it README.md, or simply upload the original files. See [publishing instructions](../PUBLISHING.md).

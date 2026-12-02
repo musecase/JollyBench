@@ -8,7 +8,6 @@ Each reveal includes the model's original submission, the physical result, and a
 
 ## Follow the calendar
 
-- [December 1 — Haiku 5.5: JollyBell](entries/01-haiku-5.5/)
 - [All revealed entries](entries/)
 - [Scoring rubric](SCORING.md)
 - [Challenge and methodology](RULES.md)

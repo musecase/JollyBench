@@ -1,9 +1,9 @@
 # Daily reveal workflow
 
 1. In GitHub, open `entries/` and create a folder named `DD-model-name` (use a unique date/slug for bonus entries).
-2. Copy `templates/ENTRY.md` into the folder as `README.md`; fill in only the details you have.
+2. Optionally copy `templates/ENTRY.md` into the folder as `README.md`; fill in only the details you have. Original host notes alone are also fine.
 3. Upload the original model submission and any photo, host notes, audio or video. Keep filenames intact when practical. For large videos, use an external video link rather than committing enormous files. GitHub's browser upload limit is 25 MiB per file.
-4. Update the entries index and enter scores in **Official JollyBench**. Do not copy numeric scores into the repository.
+4. Enter scores in **Official JollyBench**. Do not copy numeric scores into the repository. GitHub lists the entry folders automatically; no separate index needs updating.
 5. Post your reveal on X.
 
 ## Live leaderboard (one-time setup)
