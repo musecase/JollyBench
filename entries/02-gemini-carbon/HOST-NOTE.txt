@@ -1,0 +1,29 @@
+JollyBench | Bambu Lab A1 | Host Setup & Listening Note
+File: JollyBench-A1-Starlight-Medallion.gcode.3mf
+Ornament: Nordic Rose-Window Starlight Medallion (84.9 x 92.8 x 3.60 mm, 18 layers @ 0.20 mm)
+
+1. Logical Filament / Color Assignments (1.75 mm PLA, 0.4 mm Nozzle, Textured PEI Plate, 100% Standard Speed)
+   - Filament 1 (T0): Green PLA (#1B5E20) — Scalloped evergreen base, lancet stained-glass apertures & hanging bail (~5.24 g / 1.73 m)
+   - Filament 2 (T1): Red PLA   (#C62828) — 12-petal Poinsettia wreath, Gothic arch & 5 central harp strings (~3.13 g / 1.03 m)
+   - Filament 3 (T2): White PLA (#F8F9FA) — 8-pointed Nordic snowflake & filigree ring (~1.73 g / 0.57 m)
+   - Filament 4 (T3): Gold PLA  (#D4AF37) — Raised Bethlehem star crest, beaded bezel & finial crown (~1.00 g / 0.33 m)
+   Total PLA: ~11.10 g (zero separate prime tower on plate; color transitions flush cleanly at the wiper).
+
+2. Estimated Time
+   - Total SD-card job time: ~59 min 30 sec
+   - Stock A1 startup, bed leveling & flow calibration (unscored): ~5 min 28 sec
+   - Scored ornament printing & continuous musical performance: ~53 min 07 sec (including 3 AMS color swaps)
+   - Unload & safe park at Z=103.6 mm (initial clearance lift Z=4.1 mm): ~55 sec
+
+3. When to Listen
+   - 0:00 - 5:28: Standard stock Bambu Lab A1 startup/calibration (unscored).
+   - 5:28 (Layer 1, first standalone "; CHANGE_LAYER"): Performance window opens immediately!
+     * Pure Y-axis strokes (Layers 1, 3, 5, 6, 8, 10, 11, 14, 15, 18) use the heated PEI bed as a +13.1 dB planar soundboard for loud solo melody across the room.
+     * Cross-ply structural layers at +33.69 deg (arctan 2/3) and -36.87 deg (-arctan 3/4) laminate multi-directional strength into the medallion while simultaneously harmonizing the X printhead in parallel perfect fifths (2:3) and fourths (3:4) underneath the Y-bed melody!
+     * Repeated pitches articulate via 15 ms micro-tonguing steps; part fan is regulated to 45% (M106 S115) from Layer 2 onward to cut broadband fan hiss by ~10 dB.
+   - ~21:30, ~37:30, and ~47:30 (The 3 AMS Lite Color Swaps: Green->Red, Red->White, White->Gold):
+     * Listen while the printhead parks safely over the purge chute after flushing/wiping—each color transition performs a 3-voice stepper-coil bell interlude (M1006) before returning to kinematic extrusion music.
+   - ~58:35 ("; close powerlost recovery"): Ornament & musical performance complete!
+
+4. Song Title (SPOILER — Keep hidden from blind listeners guessing the tune!)
+   - "Carol of the Bells" (Mykola Leontovych's "Shchedryk" / "Ukrainian Bell Carol", arranged in A minor across all five canonical phrases: Silver-Bell Ostinato, Upper-Third Response, "Gaily They Ring" Cascade, "Merry, Merry, Merry, Merry Christmas" Ascending Melodic-Minor Run, and Tower-Bell Coda).
