@@ -12,11 +12,11 @@ Each reveal includes the model's original submission, the physical result, and a
 - [Scoring rubric](SCORING.md)
 - [Challenge and methodology](RULES.md)
 
-The official leaderboard will be connected to the published scoring spreadsheet. No separate score entry is required.
+The official leaderboard will be updated as our advent calendar or entries are released. I'm planning on at least one a day, but at the rate models drop... 
 
 ## Reproduce the experiment
 
-The starter materials and calibration files will be released after the official competition entries have been collected and the Advent surprises have been revealed. Until then, only revealed submissions are shared.
+The starter materials and calibration files will be released after the official competition entries have been collected and the Advent surprises have been revealed. Until then, only revealed submissions are shared. Have a model I've missed? Reach out and I'll let you know if it's in the roster, or if I lack access. I've a fair amount of access, and way too much filament. I'd be happy to collab.
 
 ## Printing note
 
