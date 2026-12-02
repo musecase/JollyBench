@@ -1,0 +1,22 @@
+JollyBell: host note
+
+Song (for the host; keep it from listeners if you want them to guess): "We Wish You a Merry Christmas", a traditional carol in the public domain. The file transposes it down a fourth, into G major.
+
+What prints: a bell about 52 mm wide and 57 mm tall with a hanging loop on top. It prints base-down with no supports.
+
+Filament and colour
+- One filament: gold PLA (#D4AF37), about 5.6 m or 17 g.
+- Put gold PLA in filament position 1 (AMS Lite slot 1 if you use the AMS).
+- The file keeps the stock bumper's tool selection (T1000). If the printer asks you to map filaments, map the gold PLA to the one filament it lists.
+- Textured PEI plate. Stock PLA temperatures (nozzle 220 C, bed 65 C). Standard speed, 100%.
+
+Estimated time: about 74 minutes from the start of the print, including heat-up and homing. This is a simulation calibrated against the stock bumper's own printed time. I did not measure it on a printer.
+
+When to listen: the whole print is the performance window. The bed sings in eight bursts totalling about 92 seconds of melody. Start times, counted from the first layer (add a few minutes for heat-up and homing):
+- about 7, 22, 36, 48, 57, 63, 66 and 68 minutes
+
+How it sings: the nozzle parks off to the side of the bell at X 170 while the bed moves front to back. Pitch follows bed speed (about 10.25 Hz per mm/s), so the tune comes from the Y-axis stepper motors.
+
+Known limits
+- The tone table covers 40 to 60 mm/s (410 to 615 Hz). About 68 of the 194 notes fall outside that range: E5, F5 and G5 (659 to 784 Hz) above it, and G4 (392 Hz) below it. Those notes are extrapolated and may not land on the intended pitch.
+- Nothing here was tested on a real A1 or heard through a microphone. The timing and the note pitches come from the reference table and the stock bumper file.
