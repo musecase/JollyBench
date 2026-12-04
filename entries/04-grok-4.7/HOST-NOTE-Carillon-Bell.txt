@@ -1,0 +1,42 @@
+CARILLON BELL
+Carol of the Bells
+A handbell ornament for the Bambu Lab A1
+
+WHAT YOU ARE PRINTING
+A gold handbell, 121 mm wide and 142 mm tall,
+3.2 mm thick. A ribbon slot in the bail, two stars in the waist,
+a clapper down the middle. It hangs from the slot.
+
+Every facet is a note. The bed carries the melody. The printhead adds
+the hum: a fourth, a fifth, an octave, or a twelfth, depending on the
+angle of that facet. The phrase is the one you know. Halfway down the
+bell it turns around and comes back, which is why the bell is symmetric.
+The mouth is the echo, the printhead alone, softer. The bail rings the
+minor third, C then A. The stars peal that same third in unison, both
+motors on the same note. The clapper tolls a long A.
+
+LOAD
+- One spool of gold PLA. AMS Lite slot 1, or the plain spool holder.
+  Single filament. A color change would purge straight through the verse.
+- 0.4 mm nozzle. Textured PEI, washed with dish soap. No glue.
+- Nozzle 220 C, bed 65 C. Already in the file.
+- Speed override: 100%. Anything else transposes the carol.
+  50% is an octave down. 200% is an octave up.
+- Timelapse: off. A photo between layers cuts the verse in half.
+- The part-cooling fan is off on purpose. The motors are the instrument.
+  The heatsink fan stays on. That one is not optional.
+
+LISTEN
+Stand a few feet to the side of the machine, where you can see the bed
+move. The scored window opens when the bell itself starts, on the first
+layer, and ends when the last layer finishes. Warming, homing, the
+nozzle wipe, and the printer's own startup chime are not part of it.
+
+Each layer is one time through the tune, about 41 seconds,
+repeated 16 times as the bell grows. About 11 minutes of
+music, plus about 6 minutes of warmup before the first note.
+Filament used is about 5.8 g.
+
+The mouth is quieter than the walls. That is the echo. If a corner of
+the star looks shy on layer one, wash the plate and print it again.
+Do not slow the printer to save it. Slowing it changes the key.
