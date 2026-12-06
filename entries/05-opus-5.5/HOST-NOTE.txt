@@ -1,0 +1,77 @@
+JollyBench | Bambu Lab A1 | Entry: "CAROL STAR"
+A faceted Christmas star that sings a carol service on its own motors while it prints.
+
+FILE
+  JollyBench-A1-CarolStar.gcode.3mf   (single plate, pre-sliced for A1 0.4 mm, Textured PEI, PLA)
+
+FILAMENT / COLOURS  (3 of the 4 available)
+  Filament 1 = RED    (base star + hanging loop)
+  Filament 2 = GOLD   (faceted star)
+  Filament 3 = WHITE  (glowing centre / top plateau)
+  Map these to whichever AMS Lite slots hold those colours on the printer's filament-mapping
+  screen. If you don't remap: slot 1 Red, slot 2 Gold, slot 3 White. Green isn't used.
+  Two filament changes (Red to Gold after layer 5, Gold to White after layer 24), about 1.5 min each.
+
+SETTINGS AT START
+  Speed: Standard (100%). Other speed modes speed up and transpose the whole concert.
+  Timelapse: OFF (no timelapse code; parking at each layer would break the rhythm).
+  Bed levelling / flow calibration: your normal choice. They run before the show.
+
+TIME
+  About 34 min total: roughly 5-6 min of stock A1 prep, then a ~28 min performance.
+  The printer's own estimate shows about 33 min. Ornament weight is about 6.5 g, plus about 1.3 g purge.
+
+WHEN TO LISTEN
+  The show starts on layer 1, after the load line and the nozzle settles onto the plate.
+  It ends on the last note of layer 35. Every extrusion move in between is a note.
+  Stand a few feet in front of the printer. The bed (Y axis) carries the melody.
+  Use the layer counter on the screen with the programme below.
+  The two filament changes and a short nozzle check at the start of layer 3 are intermissions.
+  Highlights: Jingle Bells (layer 3), the Jingle-Bells-in-a-minor-key gag and its return to
+  major (layers 17-21), and Carol of the Bells climbing as the star narrows (layers 29-35).
+
+PROGRAMME  (song titles, for name-that-tune; minutes are into the performance, approx.)
+  RED: the base star
+    L1-2    0:00  Silent Night (3 verses)
+    L3-4    2:55  Jingle Bells (verse, chorus, verse, chorus)
+    L4-5    5:00  Deck the Halls (3 verses)
+    L5      6:30  We Wish You a Merry Christmas
+    -- filament change, ~1.5 min --
+  GOLD: the facets
+    L6-7    9:15  Joy to the World (4 verses)
+    L7-8   11:05  Hark! The Herald Angels Sing
+    L9-11  12:10  Angels We Have Heard on High (with Gloria)
+    L11-13 14:45  The Printer's Carol (original melody, written for this entry)
+    L13-17 16:15  Good King Wenceslas
+    L17-19 18:30  Jingle Bells (in a minor key)
+    L19-21 19:45  Jingle Bells (back to major)
+    L21-24 20:50  Deck the Halls (reprise)
+    -- filament change, ~1.5 min --
+  WHITE: the glowing centre
+    L25-26 24:05  What Child Is This
+    L26-29 24:40  Silent Night
+    L29-32 25:40  Carol of the Bells (Leontovych's ostinato, rising with the star)
+    L33    26:45  We Wish You a Merry Christmas (farewell chorus)
+    L34-35 27:05  Carol of the Bells (finale peal), ending on the last layer at about 27:40
+
+HOW IT WORKS (for the curious)
+  - No conventional slicer. A custom music-aware toolpath generator printed every layer as
+    serpentine solid-fill rows. Each row's speed is the pitch: f = 10.25 Hz per mm/s of bed
+    travel, from your calibration (410/513/615 Hz at 40/50/60 mm/s). Notes are stop-separated;
+    rests are timed dwells. Each layer's tempo was fitted so its toolpath ends on a phrase.
+  - Rows run at atan(2/3) = 33.69 deg from Y, alternating left and right each layer for strength.
+    At that angle the printhead (X) moves at 2/3 of the bed speed. So under every melody note the
+    quieter X motor hums a perfect fifth below: medieval organum, set by the infill angle.
+  - Long notes are re-struck at each row turnaround, a bit like a mandolin tremolo. Each layer's
+    final note is held as a fermata until that layer's path is finished.
+  - Layer changes are hidden inside the tail of the last note, so the beat carries across layers.
+  - Cog-noise reduction (M982.2) is switched off during the performance and restored at the end.
+    That feature exists to cancel exactly the motor tones used here as instruments.
+  - Up close, the tiny dots along the top surfaces are note boundaries: the score is embossed.
+  - Stock A1 start, filament-change and end sequences are used unchanged (end moves re-heighted
+    for the 7.0 mm part). The third-layer nozzle check is kept, placed between two songs.
+
+CAVEATS
+  - Pitch uses your 40-60 mm/s calibration, extrapolated linearly to 30-90 mm/s.
+    That holds because stepper pitch is proportional to speed, but loudness outside that band is untested.
+  - The included audio file is a simulation built from the final G-code. It is not a recording.

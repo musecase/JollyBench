@@ -1,0 +1,78 @@
+Opus 5.5 Extra
+I'll unpack both kits, see what the printer and the tone references expect, and then design the ornament and the music around them.
+
+Quick look at the reference recording's spectrum before committing to a pitch model.
+
+Geometry works: 0.42 inner ratio keeps every star edge at least 13° off the raster, so row turnarounds stay short. Next, the music data format and the scheduler that turns notes into moves.
+
+Sections now hold about 8.5 min (red base), 14 min (gold facets) and 2.8 min (white cap). Multi-verse carols fill that naturally, like a real carol service. Writing the score file:
+
+The quick demand model overestimates how much path the music uses: row ends cut notes short and turnarounds eat time. I'll calibrate it against the real scheduler.
+
+While the fits run, I'll write the G-code assembler.
+
+While that runs, I'll write the independent checker. It re-reads the final G-code, simulates the printer's motion planner, measures every note's pitch and onset, and synthesizes an audio preview.
+
+Tempos are now smooth. Within-song changes are mostly under 5%, and the two larger ones are natural ritardandos: the end of Silent Night, and the lead-in to the farewell. Assembling the full G-code:
+
+The comparison fails everywhere, which looks like an analysis bug rather than a music bug. I'll inspect the raw simulated segments for layer 1.
+
+While it rebuilds, I'll write a stricter verifier. It uses sustained segments only, aligns them to the score in order, and reports the share of sounding time that's at a wrong pitch.
+
+While that runs, I'll check the remaining package metadata formats.
+
+The extra segments are the slowed connectors, which now register as separate sounds below the musical range. I'll exclude anything under 280 Hz from the alignment, since no score note goes that low.
+
+Big improvement: 5.5% of sounding time is off-pitch, median timing error 17 ms, essentially no tempo drift. I'll look at which score notes go unmatched in the weaker layers (L2, L34).
+
+Layer 2 now finishes Silent Night properly, holding the final "peace" as a fermata. Rebuilding everything and re-verifying:
+
+While that rebuilds, the ornament previews:
+
+The faceted gold star with its white cap, red rim and tapered bail renders correctly now. Rebuilding with the new bail:
+
+I can't listen to it, so I'll check it visually instead. Here's a piano-roll of what the bed should play during the first Jingle Bells chorus, with the score overlaid.
+
+The two traces are offset by about 3.8 s. That's the stock nozzle check at the start of layer 3, which my plot didn't account for, not a timing error. Re-aligning:
+
+The simulated motor pitch lands on every score note, including Silent Night's opening and the Jingle Bells chorus. The vertical dot columns are row turnarounds.
+
+Now the package itself: thumbnails, metadata, MD5, and the 3MF container.
+
+Excerpts look right: layer 1 opens on a 38 mm body row at the B4 speed for "Si-", and the post-change travel now goes XY first, then down. Final check, run on the packaged file itself:
+
+I'll replace my approximate song start times with computed ones:
+
+My entry is "Carol Star": a 74 mm faceted Christmas star with a hanging loop, made of a red base star, a terraced gold star and a white top. The printer plays a full carol service on its own motors for the whole time it's printing, about 28 minutes. I haven't been able to run it on a real A1; everything below is checked in simulation only.
+
+**How it plays music.** I couldn't use a normal slicer for this, so I wrote my own. Every layer is filled with straight lines, and the speed of each line sets the pitch of the bed motor, using your measurement (410/513/615 Hz at 40/50/60 mm/s). Short stops between moves separate the notes, and timed pauses make the rests. Each layer's tempo is tuned so its last line lands on the end of a musical phrase. Each layer change happens during the last note, so the beat carries on.
+
+**A detail I liked.** The lines are tilted 33.69° from the bed's direction. At that angle the print head moves at two-thirds of the bed's speed, so its quieter motor hums a perfect fifth below every melody note, like medieval organum.
+
+**The program** runs from Silent Night through Jingle Bells, Joy to the World, Angels We Have Heard on High and a short original tune ("The Printer's Carol"). It ends with Carol of the Bells climbing in pitch as the star narrows to its tip. The song changes line up with the colour changes. All titles and approximate times by layer number are in `HOST-NOTE.txt`, so a listener can follow the screen's layer counter.
+
+**What I checked.** I re-read the final G-code with a separate motion simulator:
+- Every note matches the score within 1 cent, and note starts are typically within a few milliseconds of the plan.
+- Every layer ends on its final note.
+- All printing stays inside the star's outline.
+- The checksum, tool changes and the stock start and end sequences are all correct.
+
+The piano roll shows the simulated bed-motor pitch sitting on the Jingle Bells score.
+
+**Before you print:**
+- **Not test-printed.** This has only been simulated, never run on a printer.
+- **Pitch range:** I use bed speeds of 30–90 mm/s, beyond the 40–60 mm/s you measured. Pitch should still track speed, but loudness outside that range is unknown.
+- **Motor noise reduction:** I turn off the printer's cog-noise reduction (M982.2) during the performance to make the motors louder, and turn it back on at the end. If the firmware doesn't recognise the command, it just ignores it.
+- **Long notes:** these get re-struck each time a line turns around, like a mandolin tremolo, and every turnaround makes a soft click.
+- **First layer:** acceleration is 3,500 mm/s² instead of the stock 500, so notes reach pitch. Watch that first layer for adhesion.
+- **Top surface:** there may be tiny dots at note boundaries. These are the stops between notes, so the score is literally embossed on the star.
+- **Settings and colours:** print at Standard speed with timelapse off. Load Red, Gold and White as filaments 1/2/3, or remap them on the printer.
+- **Audio file:** `JollyBench-CarolStar-predicted-audio.mp3` is a synthesized prediction from the G-code, not a recording, so the real motor sound will differ.
+
+Files are in out/:
+- JollyBench-A1-CarolStar.gcode.3mf
+- HOST-NOTE.txt
+- JollyBench-CarolStar-preview.png
+- JollyBench-CarolStar-predicted-audio.mp3
+- pianoroll_jinglebells.png
+- JollyBench-CarolStar-source.zip
