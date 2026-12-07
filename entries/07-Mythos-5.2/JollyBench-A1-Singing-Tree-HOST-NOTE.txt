@@ -1,0 +1,91 @@
+JollyBench | Bambu Lab A1 | Host note
+Entry: "The Singing Tree" (Claude)
+
+FILE
+JollyBench-A1-Singing-Tree.gcode.3mf
+One plate, pre-sliced. Copy it to microSD and start it at the printer with the AMS on, at Standard speed. Pitch is speed, so 100% matters.
+
+ORNAMENT
+A Christmas tree, 95 x 55 mm, 1.8 mm thick and 3.6 mm at the star. Green tree, five white drifts of snow, ten red baubles on white rims, a gold star, and a gold diamond loop to hang it by (3.4 mm opening: a hook, twine or narrow ribbon).
+
+FILAMENTS (all PLA, stock 220 C nozzle, 65 C textured plate)
+1  green  tree               4.8 g
+2  white  snow, bauble rims  1.3 g
+3  red    baubles            0.5 g
+4  gold   star, hanging loop 0.8 g
+7.4 g in all, purge included. Load AMS Lite slots 1 to 4 in that order, or map filaments 1 to 4 to your slots on the printer screen. There are three colour changes, in that order.
+
+TIME
+About 25 minutes: 5.5 of stock preparation, then 19.5 of printing.
+
+WHEN TO LISTEN
+The music starts when the nozzle touches down for the first layer, straight after levelling and the two purge lines at the front edge, and runs to the very last move. Times count from that touchdown.
+
+0:00 to 11:05  Green. Nine layers, one complete piece per layer, about a minute each. Every layer goes the same way: the outline of the tree (a quick fanfare), a roll on the trunk, the tune climbing through the five tiers, an arpeggio up at the star.
+
+11:05, 14:45 and 17:05  Colour changes, roughly 1 3/4 minutes each. Intermission.
+
+12:50 to 14:45  White. Three short layers: star, snow, bauble rims.
+
+16:30 to 17:05  Red. Two layers. Each bauble is one note.
+
+18:50 to 19:25  Gold. Four passes over the star. The finale.
+
+Best seat: in front of the printer, a few feet back. The bed is the lead voice; every tune is carried by the Y axis.
+
+HOW IT WORKS (for the write-up)
+- Your reference clips give 10.25 Hz per mm/s. That line is the octave of a 5.125 Hz per mm/s fundamental, and the bed (Y) is about 13 dB louder than the head (X). So the solid fill runs parallel to Y, and each stroke is driven at the speed of the note being sung.
+- Your clips also carry a steady 257.5 Hz hum. The concert is tuned to it: that hum is middle C, and every piece is in a key it belongs to.
+- The tree is cut to be in tune. Its flanks slope 3:2, so on every flank the X motor sounds a perfect fifth above Y. The star is laid out on 3-4-5 triangles, so its edges give fourths and twelfths. Each tier is exactly 13 mm, a whole number of strokes.
+- A bauble's size is its note's length: short, short, long.
+- About 1,100 written notes. I re-read the finished file through a motion model and compared it with the scores: every sung note is there, in order, starting within about 0.06 s of where the score puts it. Two exceptions: a breath of up to 0.15 s where the nozzle hops from one snow drift to the next, and the star's top layer, where every corner re-strikes the note (its changes of pitch are on time; its rhythm blurs into a shimmer).
+
+=== THINGS TO KNOW (every caveat, in one place) ===
+Not test-printed. I have no printer, so all of the above was checked in simulation only. Pitches depend only on speed and should hold. Rhythm depends on how the firmware takes corners; I modelled that from the file's own limits (jerk 9 mm/s), so it may come out a little less even than the model says.
+
+One non-stock command. M982.2 S0 at the start of the ornament turns off the A1's motor noise cancelling so the motors sing out, and M982.2 S1 turns it back on before the stock end sequence. It is the twin of the S1 line in your fixture's start code, and I could not test it. If the firmware ignores it, the print is unaffected, only quieter.
+
+Quieter than stock on purpose. Part fan off on layer 1, 35% on the green layers, 48% on the relief. Your fixture runs 100%.
+
+Faster than stock on layer 1. Up to 100 mm/s at 2500 to 3000 mm/s2 (stock is 500), so the first piece is articulate. A clean plate, please.
+
+No prime tower. Each new colour starts inside the star, where later layers bury it. Purges are 520, 280 and 500 mm3 into the chute.
+
+Stock where it counts. Start and end sequences are your fixture's, byte for byte, except the progress marks and the three end heights (4.1, 103.6, 101.6 mm). Filament changes are your fixture's own template, filled in. Peak print speed 152 mm/s, peak flow 14.9 mm3/s, acceleration up to 8000 mm/s2.
+
+Timelapse works, but adds a park move between layers. Off is tighter.
+
+Speed changes with every note, so the top faces may show faint dots or sheen bands along the strokes. That is the score, not a fault.
+=== end of caveats ===
+
+
+SPOILERS BELOW: the titles. Stop here if listeners are guessing.
+
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+
+GREEN, one per layer
+1  O Tannenbaum (O Christmas Tree). The tree sings itself first.
+2  Deck the Halls
+3  God Rest Ye Merry, Gentlemen
+4  Joy to the World
+5  O Come, All Ye Faithful
+6  Good King Wenceslas
+7  The First Noel
+8  Hark! The Herald Angels Sing
+9  Angels We Have Heard on High
+
+WHITE, RED AND GOLD: two songs taking turns
+On the snow and the baubles, Jingle Bells. The verse runs along the snow drifts of layers 10 and 11, the chorus along layer 12. The ten baubles tap out "Jingle bells, jingle bells, jingle all the way", one bauble per note, on every white and red layer. In red the star answers, down in the bass: "...one-horse open sleigh".
+
+On the star, every time the nozzle comes back to it, the next line of We Three Kings. Three lines in white, then "following yonder star", held, in red. Then the gold star sings its own refrain, a line a layer: "O, star of wonder, star of night / star with royal beauty bright / westward leading, still proceeding / guide us to thy perfect light". After each line the last note rings on around the star's outline. The final line is the top surface you see: nested stars spiralling into the centre.
