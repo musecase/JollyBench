@@ -1,0 +1,45 @@
+JollyBench | Bambu Lab A1 Submission Host Note
+==============================================
+Entry: The Carolling Starlight Bauble
+File:  Carolling-Starlight-Bauble-A1.gcode.3mf
+MD5:   06261FAB400F2C31E6DE05215FD08F02
+
+Printer Profile
+---------------
+- Bambu Lab A1 (full-size) with AMS Lite
+- 0.4 mm nozzle, Bambu Textured PEI plate, 1.75 mm PLA (220 C nozzle / 65 C bed)
+- Standard speed (100%), no supports required
+- Dimensions: 91.6 x 111.4 x 6.4 mm (32 layers @ 0.20 mm), ~24.34 g total PLA
+
+AMS Lite Filament / Color Assignments
+-------------------------------------
+- Slot 1 (T0, initial): Gold PLA  (#D4AF37) - 4.67 m (14.16 g)
+- Slot 2 (T1):          Red PLA   (#B81428) - 1.92 m (5.81 g)
+- Slot 3 (T2):          White PLA (#F8F9FA) - 0.84 m (2.54 g)
+- Slot 4 (T3):          Green PLA (#196F3D) - 0.60 m (1.83 g)
+
+Estimated Print Time
+--------------------
+- Printing time: 103m 49s
+- Total estimated time (including startup, leveling, and shutdown): 109m 19s
+
+When to Listen & Musical Program
+--------------------------------
+The Y-axis (bed) motor performs a 5-carol suite continuously during the solid vertical infill
+of all 32 layers, calibrated to your A1's measured Y-axis pitch law (F = 5.85 * f_Hz):
+
+  Movement I   (00:00 - 61:21 | Layers  1- 9, Gold ): Jingle Bells (D Major)
+               Feature: 12-scallop Victorian filigree halo, crown & hanging eyelet
+  Movement II  (61:21 - 83:51 | Layers 10-15, Red  ): We Wish You a Merry Christmas (A Major)
+               Feature: Crimson velvet night-sky medallion & crown collar
+  Movement III (83:51 - 95:12 | Layers 16-20, White): Silent Night (Bb Major)
+               Feature: Rolling snowdrifts, 6 sky stars, frosted pearl ring & tree halo
+  Movement IV  (95:12 - 101:33| Layers 21-26, Green): O Christmas Tree (A Major)
+               Feature: 5-tier evergreen Christmas tree & holly wreath arc
+  Movement V   (101:33- 103:48| Layers 27-32, Gold ): Joy to the World (E Major)
+               Feature: Faceted Star of Bethlehem, catenary garlands, baubles & beads
+
+Best listening highlights:
+- 02:00-05:00 (Layer 2+, once M204 S8000 engages for crisp articulation on Jingle Bells)
+- 62:30 (right after the Gold->Red swap for We Wish You a Merry Christmas)
+- 96:00-103:48 (the green tree and golden star finale)
