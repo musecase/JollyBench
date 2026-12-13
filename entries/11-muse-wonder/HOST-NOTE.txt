@@ -1,0 +1,35 @@
+JollyBench - Muse Wonder - Singing Tree Ornament
+File: MuseWonder-Singing-Tree-A1.gcode.3mf (single plate, copy to microSD)
+
+PRINTER / FILAMENT
+- Bambu Lab A1, 0.4 mm nozzle, Textured PEI plate, standard speed (100%).
+- ONE filament only: logical Filament 1 = GOLD PLA.
+  Assign the gold spool to Filament 1 in the AMS Lite mapping when starting.
+- No other colours, no filament swaps, nothing to do during the print.
+- In the file already: 220 C nozzle / 65 C bed. Approx. 0.6 m / 1.8 g PLA.
+- Estimated total time: about 11 minutes from pressing start
+  (the usual heat/level/calibration takes the first part; the singing
+  ornament itself takes about 5 minutes).
+
+WHEN TO LISTEN
+- The scored music starts when the ornament itself starts printing,
+  after homing, bed levelling and the front calibration lines.
+- Layer 1 is a slow, low-key introduction. Layers 2-5 sing the main
+  verses, the raised garlands/baubles add a softer verse, and the
+  star on the last layer plays the finale. The performance ends when
+  the ornament is complete (stock start/finish chimes are not scored).
+- Best heard standing a few feet away; please leave the part-cooling
+  fan settings in the file as they are (kept low so the motors sing).
+
+SONG TITLE (host only - please do not announce it before listening,
+so the listener can guess): "O Christmas Tree" (O Tannenbaum).
+The gold tree is singing its own carol.
+
+THE ORNAMENT
+- About 90 x 129 mm, 1.8 mm thick, with an integral hanging ring at
+  the top (7.6 mm hole - ribbon or string). Raised star, garlands
+  and baubles on the front face.
+- Let the plate cool, then flex/peel gently - it is a light lace
+  panel with a solid rim. No supports, no brim, no assembly.
+
+Thank you for printing it!
